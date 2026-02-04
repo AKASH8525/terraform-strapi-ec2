@@ -153,6 +153,9 @@ npm run develop -- --host=0.0.0.0
   ```
 * Create admin user and verify application access.
 
+<img width="770" height="442" alt="Screenshot 2026-02-02 120319" src="https://github.com/user-attachments/assets/d201dc82-f2bd-4a04-ad22-58ff84f650e7" />
+
+
 ---
 
 ## Errors Encountered and Resolutions
